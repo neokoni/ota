@@ -1,0 +1,24 @@
+{
+  "codename": "houji",
+  "name": "Xiaomi 14",
+  "systems": [
+    {
+      "name": "uwuAOSP",
+      "versions": [
+        {
+          "version": "uwu-17",
+          "label": "类原生 uwuAOSP 17",
+          "otaUrl": "/uwuAOSP/uwu-17/houji/ota.json",
+          "releases": [
+            {
+              "date": "2026-12-06",
+              "changes": [
+                "初始构建: uwuAOSP 17.0.184"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

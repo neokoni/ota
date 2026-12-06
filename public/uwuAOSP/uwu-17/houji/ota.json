@@ -1,0 +1,18 @@
+[
+  {
+    "datetime": 1796568802,
+    "type": "UNOFFICIAL",
+    "version": "17.0.184",
+    "files": [
+      {
+        "filename": "uwuAOSP-17.0.184-20261206-UNOFFICIAL-houji-signed.zip",
+        "size": 4546530801,
+        "sha256": "fcd0be5e0fd734762bbfaadda6cea1bf890c5d9f2af6db8bb92720263d3ea97a",
+        "url": "https://pan.neokoni.ink/d/NeoBuilds/houji/uwuAOSP/uwu-17/2026-12-06/uwuAOSP-17.0.184-20261206-UNOFFICIAL-houji-signed.zip",
+        "os_sdk_level": "37",
+        "os_patch_level": "2026-10-01",
+        "ota_property_files": "payload_metadata.bin:4854:185454,payload.bin:4854:4546522389,payload_properties.txt:4546527301:156,apex_info.pb:2228:1580,care_map.pb:3855:932,metadata:69:688,metadata.pb:825:1355"
+      }
+    ]
+  }
+]
