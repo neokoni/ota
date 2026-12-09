@@ -28,6 +28,9 @@ coverage
 
 .eslintcache
 
+.Trash
+.Trash*
+
 # Cypress
 /cypress/videos/
 /cypress/screenshots/

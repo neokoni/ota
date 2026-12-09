@@ -1,7 +1,7 @@
 <template>
   <div class="app-shell">
     <m3e-app-bar class="top-app-bar">
-      <m3e-icon-button slot="leading" aria-label="切换导航抽屉" toggle>
+      <m3e-icon-button slot="leading" :aria-label="t('app.toggleNavigation')" toggle>
         <m3e-drawer-toggle for="nav-drawer"></m3e-drawer-toggle>
         <m3e-icon name="menu"></m3e-icon>
         <m3e-icon slot="selected" name="menu_open"></m3e-icon>
@@ -9,13 +9,30 @@
 
       <span slot="title" class="brand" @click="navigate('/')">
         <img class="brand-logo" src="https://res.neokoni.ink/neokoni/svg/favicon.svg" alt="" />
-        <span class="brand-name">NeoBuilds Changelog</span>
+        <span class="brand-name">{{ t('app.brand') }}</span>
       </span>
+
+      <m3e-icon-button slot="trailing" :title="languageLabel" :aria-label="languageLabel">
+        <m3e-menu-trigger for="language-menu">
+          <m3e-icon name="translate"></m3e-icon>
+        </m3e-menu-trigger>
+      </m3e-icon-button>
 
       <m3e-icon-button slot="trailing" :title="themeLabel" :aria-label="themeLabel" @click="cycleThemeMode">
         <m3e-icon :name="themeIcon"></m3e-icon>
       </m3e-icon-button>
     </m3e-app-bar>
+
+    <m3e-menu id="language-menu" position-x="before">
+      <m3e-menu-item-radio
+        v-for="option in localeOptions"
+        :key="option.code"
+        :checked="locale === option.code"
+        @click="setLocale(option.code)"
+      >
+        {{ option.label }}
+      </m3e-menu-item-radio>
+    </m3e-menu>
 
     <m3e-drawer-container
       class="drawer-container"
@@ -23,21 +40,21 @@
       start-mode="auto"
       @change="syncDrawer"
     >
-      <nav slot="start" id="nav-drawer" class="navigation-drawer" aria-label="站点导航">
+      <nav slot="start" id="nav-drawer" class="navigation-drawer" :aria-label="t('app.navigation')">
         <m3e-nav-rail mode="compact">
           <m3e-nav-item
             :selected="route.path === '/'"
             @click="navigate('/')"
           >
             <m3e-icon slot="icon" name="home"></m3e-icon>
-            主页
+            {{ t('app.home') }}
           </m3e-nav-item>
           <m3e-nav-item
             :selected="isDevicesSection"
             @click="navigate('/devices')"
           >
             <m3e-icon slot="icon" name="devices"></m3e-icon>
-            设备列表
+            {{ t('app.devices') }}
           </m3e-nav-item>
         </m3e-nav-rail>
       </nav>
@@ -70,9 +87,11 @@ import { computed, ref } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { siteConfig } from '@/config/site';
 import { cycleThemeMode, themeMode } from '@/config/theme';
+import { localeOptions, setLocale, useAppI18n } from '@/i18n';
 
 const route = useRoute();
 const router = useRouter();
+const { t, locale } = useAppI18n();
 const persistentDrawer = window.matchMedia('(min-width: 840px)');
 const drawerOpen = ref(persistentDrawer.matches);
 
@@ -88,11 +107,17 @@ const themeIcon = computed(() => {
 
 const themeLabel = computed(() => {
   switch (themeMode.value) {
-    case 'light': return '当前: 浅色模式';
-    case 'dark': return '当前: 深色模式';
-    default: return '当前: 自动模式';
+    case 'light': return t('theme.current', { mode: t('theme.light') });
+    case 'dark': return t('theme.current', { mode: t('theme.dark') });
+    default: return t('theme.current', { mode: t('theme.auto') });
   }
 });
+
+const languageLabel = computed(() =>
+  t('language.current', {
+    language: localeOptions.find((option) => option.code === locale.value)?.label ?? locale.value,
+  }),
+);
 
 function navigate(path: string) {
   if (!persistentDrawer.matches) drawerOpen.value = false;

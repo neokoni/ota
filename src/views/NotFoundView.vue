@@ -5,9 +5,9 @@
     </div>
     <div class="content">
       <m3e-heading variant="display" size="large" level="1" class="title">404</m3e-heading>
-      <p class="description">哎呀呀, 找不到了喵。</p>
+      <p class="description">{{ t('notFound.description') }}</p>
       <m3e-button variant="filled" @click="router.push('/')">
-        主页
+        {{ t('notFound.home') }}
         <m3e-icon slot="trailing-icon" name="home"></m3e-icon>
       </m3e-button>
     </div>
@@ -16,8 +16,10 @@
 
 <script setup lang="ts">
 import { useRouter } from 'vue-router';
+import { useAppI18n } from '@/i18n';
 
 const router = useRouter();
+const { t } = useAppI18n();
 </script>
 
 <style scoped>

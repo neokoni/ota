@@ -6,12 +6,12 @@
       </m3e-heading>
 
       <p class="hero-description">
-        查看Neokoni的ROM的更新记录
+        {{ t('home.description') }}
       </p>
 
       <div class="hero-actions">
         <m3e-button variant="filled" @click="router.push('/devices')">
-          选择设备
+          {{ t('home.selectDevice') }}
           <m3e-icon slot="trailing-icon" name="arrow_forward"></m3e-icon>
         </m3e-button>
         <m3e-button
@@ -30,8 +30,10 @@
 
 <script setup lang="ts">
 import { useRouter } from 'vue-router';
+import { useAppI18n } from '@/i18n';
 
 const router = useRouter();
+const { t } = useAppI18n();
 </script>
 
 <style scoped>

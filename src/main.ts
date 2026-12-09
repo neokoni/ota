@@ -16,6 +16,7 @@ import '@m3e/web/heading';
 import '@m3e/web/icon';
 import '@m3e/web/icon-button';
 import '@m3e/web/list';
+import '@m3e/web/menu';
 import '@m3e/web/nav-rail';
 
 import '@m3e/icons/outlined/arrow_back';
@@ -34,15 +35,18 @@ import '@m3e/icons/outlined/menu_open';
 import '@m3e/icons/outlined/open_in_new';
 import '@m3e/icons/outlined/rocket_launch';
 import '@m3e/icons/outlined/system_update_alt';
+import '@m3e/icons/outlined/translate';
 import '@m3e/icons/outlined/update';
 
 import { createApp } from 'vue';
 import App from './App.vue';
 import router from './router';
+import { i18n } from './i18n';
 import { initTheme } from './config/theme';
 
 initTheme();
 
 const app = createApp(App);
 app.use(router);
+app.use(i18n);
 app.mount('#app');

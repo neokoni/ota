@@ -3,7 +3,7 @@
     <m3e-card variant="filled" class="hero-card">
       <div slot="content">
         <div class="hero-content">
-          <m3e-icon-button aria-label="返回版本列表" @click="router.back()">
+          <m3e-icon-button :aria-label="t('changelog.back')" @click="router.back()">
             <m3e-icon name="arrow_back"></m3e-icon>
           </m3e-icon-button>
           <div class="hero-heading">
@@ -18,7 +18,7 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            查看系统更新文件 (JSON)
+            {{ t('changelog.viewOta') }}
             <m3e-icon slot="trailing-icon" name="system_update_alt"></m3e-icon>
           </m3e-button>
         </div>
@@ -36,7 +36,7 @@
           <m3e-heading variant="title" size="medium">{{ release.date }}</m3e-heading>
           <m3e-chip v-if="index === 0" variant="elevated">
             <m3e-icon slot="icon" name="check_circle"></m3e-icon>
-            最新
+            {{ t('changelog.latest') }}
           </m3e-chip>
         </div>
         <ul slot="content" class="release-list">
@@ -47,7 +47,7 @@
 
     <div v-else class="empty-state">
       <m3e-icon name="history"></m3e-icon>
-      <p>未找到更新日志</p>
+      <p>{{ t('changelog.empty') }}</p>
     </div>
   </div>
 </template>
@@ -56,9 +56,11 @@
 import { computed } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { getDevice, getSystem } from '@/config/devices';
+import { useAppI18n } from '@/i18n';
 
 const route = useRoute();
 const router = useRouter();
+const { t } = useAppI18n();
 const codename = computed(() => route.params.codename as string);
 const systemName = computed(() => route.params.system as string);
 const versionName = computed(() => route.params.version as string);

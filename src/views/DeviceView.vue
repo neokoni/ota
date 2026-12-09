@@ -11,11 +11,11 @@
             <span class="device-codename">{{ codename }}</span>
           </div>
         </div>
-        <p class="hero-hint">选择一个系统以查看可用版本。</p>
+        <p class="hero-hint">{{ t('device.hint') }}</p>
       </div>
     </m3e-card>
 
-    <m3e-action-list variant="segmented" class="system-list" aria-label="系统列表">
+    <m3e-action-list variant="segmented" class="system-list" :aria-label="t('device.systemList')">
       <m3e-list-action
         v-for="system in systems"
         :key="system.name"
@@ -23,14 +23,14 @@
       >
         <m3e-icon slot="leading" name="deployed_code"></m3e-icon>
         {{ system.name }}
-        <span slot="supporting-text">{{ system.versions.length }} 个版本</span>
+        <span slot="supporting-text">{{ t('device.versionCount', system.versions.length) }}</span>
         <m3e-icon slot="trailing" name="chevron_right"></m3e-icon>
       </m3e-list-action>
     </m3e-action-list>
 
     <div v-if="!systems.length" class="empty-state">
       <m3e-icon name="deployed_code"></m3e-icon>
-      <p>该设备暂未配置任何系统。</p>
+      <p>{{ t('device.empty') }}</p>
     </div>
   </div>
 </template>
@@ -39,13 +39,15 @@
 import { computed } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { getDevice } from '@/config/devices';
+import { useAppI18n } from '@/i18n';
 
 const route = useRoute();
 const router = useRouter();
+const { t } = useAppI18n();
 const codename = computed(() => route.params.codename as string);
 
 const device = computed(() => getDevice(codename.value));
-const deviceName = computed(() => device.value?.name || '未知设备');
+const deviceName = computed(() => device.value?.name || t('device.unknown'));
 const systems = computed(() => device.value?.systems || []);
 
 function selectSystem(system: string) {

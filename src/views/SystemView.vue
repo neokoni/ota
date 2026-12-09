@@ -3,7 +3,7 @@
     <m3e-card variant="filled" class="hero-card">
       <div slot="content">
         <div class="hero-content">
-          <m3e-icon-button aria-label="返回设备" @click="router.back()">
+          <m3e-icon-button :aria-label="t('system.back')" @click="router.back()">
             <m3e-icon name="arrow_back"></m3e-icon>
           </m3e-icon-button>
           <div class="hero-heading">
@@ -11,11 +11,11 @@
             <span class="subtitle">{{ deviceName }}</span>
           </div>
         </div>
-        <p class="hero-hint">选择一个版本以查看更新日志。</p>
+        <p class="hero-hint">{{ t('system.hint') }}</p>
       </div>
     </m3e-card>
 
-    <m3e-action-list variant="segmented" class="version-list" aria-label="版本列表">
+    <m3e-action-list variant="segmented" class="version-list" :aria-label="t('system.versionList')">
       <m3e-list-action
         v-for="version in versions"
         :key="version.version"
@@ -30,7 +30,7 @@
 
     <div v-if="!versions.length" class="empty-state">
       <m3e-icon name="history"></m3e-icon>
-      <p>该设备暂未配置任何版本。</p>
+      <p>{{ t('system.empty') }}</p>
     </div>
   </div>
 </template>
@@ -39,9 +39,11 @@
 import { computed } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { getDevice, getSystem } from '@/config/devices';
+import { useAppI18n } from '@/i18n';
 
 const route = useRoute();
 const router = useRouter();
+const { t } = useAppI18n();
 const codename = computed(() => route.params.codename as string);
 const systemName = computed(() => route.params.system as string);
 

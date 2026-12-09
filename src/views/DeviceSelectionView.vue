@@ -1,8 +1,8 @@
 <template>
   <div class="device-selection-view">
     <header class="page-header">
-      <m3e-heading variant="headline" size="medium" level="1">选择您的设备</m3e-heading>
-      <p>选择设备代号以查看可用的系统版本。</p>
+      <m3e-heading variant="headline" size="medium" level="1">{{ t('devices.title') }}</m3e-heading>
+      <p>{{ t('devices.description') }}</p>
     </header>
 
     <div class="device-grid">
@@ -36,8 +36,10 @@
 <script setup lang="ts">
 import { useRouter } from 'vue-router';
 import { devices } from '@/config/devices';
+import { useAppI18n } from '@/i18n';
 
 const router = useRouter();
+const { t } = useAppI18n();
 
 function openDevice(codename: string) {
   void router.push(`/device/${codename}`);
