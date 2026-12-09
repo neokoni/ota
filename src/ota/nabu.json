@@ -2,75 +2,130 @@
   "codename": "nabu",
   "name": "Xiaomi Pad 5",
   "systems": [
-        {
+    {
       "name": "uwuAOSP",
       "versions": [
         {
           "version": "uwu-17",
-          "label": "类原生 uwuAOSP 17",
+          "label": {
+            "zh-cn": "类原生 uwuAOSP 17",
+            "en-us": "Custom ROM uwuAOSP 17"
+          },
           "otaUrl": "/uwuAOSP/uwu-17/nabu/ota.json",
           "releases": [
             {
               "date": "2026-12-09",
-              "changes": [
-                "上游代码:",
-                "1. 更新至uwuAOSP 17.0.184",
-                "设备树:",
-                "1. 修复qti c2的avc解码, 解决部分avc场景的解码问题e.g. FGO",
-                "2. 更新BakaSU版本(rooted_boot)"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. 更新至uwuAOSP 17.0.184",
+                  "设备树:",
+                  "1. 修复qti c2的avc解码, 解决部分avc场景的解码问题e.g. FGO",
+                  "2. 更新BakaSU版本(rooted_boot)"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. Updated to uwuAOSP 17.0.184",
+                  "Device tree:",
+                  "1. Fixed qti c2 AVC decoding, resolving decoding issues in some AVC scenarios, e.g. FGO",
+                  "2. Updated BakaSU (rooted_boot)"
+                ]
+              }
             },
             {
               "date": "2026-10-31",
-              "changes": [
-                "上游代码:",
-                "初始构建: 更新至uwuAOSP 17.0.181",
-                "设备树:",
-                "1. 移除了无用的Vibrator HAL",
-                "2. KernelSU驱动改为BakaSU(rooted_boot)",
-                "3. 初始适配Android 17的LHDC支持",
-                "4. 从OS1.0.18.0.TKXINXM更新了部分blobs",
-                "5. 改用原生双击亮屏实现",
-                "6. 移除翻盖唤醒设置项, 现在为始终启用",
-                "7. 重构小米键盘保护套的支持, 现在可以自动识别并连接",
-                "8. 合并上游内核更改"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "初始构建: 更新至uwuAOSP 17.0.181",
+                  "设备树:",
+                  "1. 移除了无用的Vibrator HAL",
+                  "2. KernelSU驱动改为BakaSU(rooted_boot)",
+                  "3. 初始适配Android 17的LHDC支持",
+                  "4. 从OS1.0.18.0.TKXINXM更新了部分blobs",
+                  "5. 改用原生双击亮屏实现",
+                  "6. 移除翻盖唤醒设置项, 现在为始终启用",
+                  "7. 重构小米键盘保护套的支持, 现在可以自动识别并连接",
+                  "8. 合并上游内核更改"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "Initial build: updated to uwuAOSP 17.0.181",
+                  "Device tree:",
+                  "1. Removed the unused Vibrator HAL",
+                  "2. Switched the KernelSU driver to BakaSU (rooted_boot)",
+                  "3. Initial adaptation of Android 17 LHDC support",
+                  "4. Updated some blobs from OS1.0.18.0.TKXINXM",
+                  "5. Switched to the native double-tap-to-wake implementation",
+                  "6. Removed the flip-to-wake setting; it is now always enabled",
+                  "7. Reworked Xiaomi keyboard cover support; it is now detected and connected automatically",
+                  "8. Merged upstream kernel changes"
+                ]
+              }
             }
           ]
         },
         {
           "version": "uwu-16",
-          "label": "类原生 uwuAOSP 16",
+          "label": {
+            "zh-cn": "类原生 uwuAOSP 16",
+            "en-us": "Custom ROM uwuAOSP 16"
+          },
           "otaUrl": "/uwuAOSP/uwu-16/nabu/ota.json",
           "releases": [
             {
               "date": "2026-08-19",
-              "changes": [
-                "上游代码:",
-                "更新uwuAOSP源码"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "更新uwuAOSP源码"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "Updated uwuAOSP sources"
+                ]
+              }
             },
             {
               "date": "2026-07-29",
-              "changes": [
-                "上游代码:",
-                "更新uwuAOSP源码",
-                "设备树:",
-                "1. 合并上游内核更改",
-                "2. 合并上游设备树更改"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "更新uwuAOSP源码",
+                  "设备树:",
+                  "1. 合并上游内核更改",
+                  "2. 合并上游设备树更改"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "Updated uwuAOSP sources",
+                  "Device tree:",
+                  "1. Merged upstream kernel changes",
+                  "2. Merged upstream device tree changes"
+                ]
+              }
             },
             {
               "date": "2026-07-09",
-              "changes": [
-                "更新uwuAOSP源码"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "更新uwuAOSP源码"
+                ],
+                "en-us": [
+                  "Updated uwuAOSP sources"
+                ]
+              }
             },
             {
               "date": "2026-06-20",
-              "changes": [
-                "**初始构建**"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "**初始构建**"
+                ],
+                "en-us": [
+                  "**Initial build**"
+                ]
+              }
             }
           ]
         }
@@ -81,117 +136,227 @@
       "versions": [
         {
           "version": "avium-16",
-          "label": "类原生 AviumUI 16",
+          "label": {
+            "zh-cn": "类原生 AviumUI 16",
+            "en-us": "Custom ROM AviumUI 16"
+          },
           "otaUrl": "/AviumUI/avium-16/nabu/ota.json",
           "releases": [
             {
               "date": "2026-06-18",
-              "changes": [
-                "上游代码:",
-                "1. 更新AviumUI",
-                "2. 更新KernelSU",
-                "设备树:",
-                "1. 优化屏幕颜色, 可设置选项同步原厂",
-                "2. 引入原厂自动亮度配置"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. 更新AviumUI",
+                  "2. 更新KernelSU",
+                  "设备树:",
+                  "1. 优化屏幕颜色, 可设置选项同步原厂",
+                  "2. 引入原厂自动亮度配置"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. Updated AviumUI",
+                  "2. Updated KernelSU",
+                  "Device tree:",
+                  "1. Improved screen colors; the available options now match the stock ROM",
+                  "2. Imported the stock auto-brightness configuration"
+                ]
+              }
             },
             {
               "date": "2026-05-18",
-              "changes": [
-                "2026-05-18 HotFix!: 修复vendor使用错误导致的音频问题",
-                "2026-05-17 更新日志: ",
-                "上游代码:",
-                "1. 更新AviumUI 16.2.1 Release",
-                "2. 更新KernelSU",
-                "设备树:",
-                "1. 回到闭源音频固件, 解决有线音频问题"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "2026-05-18 HotFix!: 修复vendor使用错误导致的音频问题",
+                  "2026-05-17 更新日志: ",
+                  "上游代码:",
+                  "1. 更新AviumUI 16.2.1 Release",
+                  "2. 更新KernelSU",
+                  "设备树:",
+                  "1. 回到闭源音频固件, 解决有线音频问题"
+                ],
+                "en-us": [
+                  "2026-05-18 HotFix!: fixed audio issues caused by wrong vendor usage",
+                  "2026-05-17 changelog: ",
+                  "Upstream code:",
+                  "1. Updated to AviumUI 16.2.1 Release",
+                  "2. Updated KernelSU",
+                  "Device tree:",
+                  "1. Reverted to the closed-source audio firmware to fix wired audio issues"
+                ]
+              }
             },
             {
               "date": "2026-04-27",
-              "changes": [
-                "上游代码:",
-                "1. 更新AviumUI 16.2.1 Preview"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. 更新AviumUI 16.2.1 Preview"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. Updated to AviumUI 16.2.1 Preview"
+                ]
+              }
             },
             {
               "date": "2026-04-22",
-              "changes": [
-                "上游代码:",
-                "1. AviumUI上游更新",
-                "设备树:",
-                "1. 使用'流畅画面'选项代替最高最低刷新率选项",
-                "2. re: 设置默认蓝牙名称",
-                "3. 一些小改动",
-                "内核:",
-                "1. 更新KernelSU",
-                "2. 更新上游"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. AviumUI上游更新",
+                  "设备树:",
+                  "1. 使用'流畅画面'选项代替最高最低刷新率选项",
+                  "2. re: 设置默认蓝牙名称",
+                  "3. 一些小改动",
+                  "内核:",
+                  "1. 更新KernelSU",
+                  "2. 合并上游",
+                  "3. 一些小改动"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. AviumUI upstream update",
+                  "Device tree:",
+                  "1. Replaced the min/max refresh rate options with the 'Smooth display' option",
+                  "2. re: set the default Bluetooth name",
+                  "3. Minor changes",
+                  "Kernel:",
+                  "1. Updated KernelSU",
+                  "2. Merged upstream",
+                  "3. Minor changes"
+                ]
+              }
             },
             {
               "date": "2026-03-19",
-              "changes": [
-                "上游代码:",
-                "1. 更新AviumUI",
-                "设备树:",
-                "1. 合并上游设备树",
-                "2. 初始化为键盘等硬件设置加入中文",
-                "3. 设置默认蓝牙名称",
-                "内核:",
-                "1. 更新KernelSU",
-                "2. 更新上游"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. 更新AviumUI",
+                  "2. 更新KernelSU",
+                  "设备树:",
+                  "1. 合并上游设备树",
+                  "2. 初始化为键盘等硬件设置加入中文",
+                  "3. 设置默认蓝牙名称",
+                  "内核:",
+                  "1. 更新KernelSU",
+                  "2. 合并上游"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. Updated AviumUI",
+                  "2. Updated KernelSU",
+                  "Device tree:",
+                  "1. Merged the upstream device tree",
+                  "2. Added Chinese to the initial setup for hardware such as the keyboard",
+                  "3. Set the default Bluetooth name",
+                  "Kernel:",
+                  "1. Updated KernelSU",
+                  "2. Merged upstream"
+                ]
+              }
             },
             {
               "date": "2026-02-26",
-              "changes": [
-                "上游代码:",
-                "1. 更新AviumUI 16.2版本(QPR2)",
-                "内核:",
-                "1. 更新KernelSU"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. 更新AviumUI 16.2版本(QPR2)",
+                  "2. 更新KernelSU",
+                  "内核:",
+                  "1. 更新KernelSU"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. Updated to AviumUI 16.2 (QPR2)",
+                  "2. Updated KernelSU",
+                  "Kernel:",
+                  "1. Updated KernelSU"
+                ]
+              }
             },
             {
               "date": "2026-01-16",
-              "changes": [
-                "上游代码:",
-                "1. 更新安卓补丁",
-                "2. 加入人脸识别支持",
-                "3. 加入即圈即搜支持",
-                "设备树:",
-                "1. 同步了一些上游更改",
-                "2. 启用\"饱和色\"颜色模式",
-                "3. KernelSU切换至<a href=\"https://github.com/rsuntk/KernelSU\" target=\"_blank\">RKSU分支</a>"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. 更新安卓补丁",
+                  "2. 加入人脸识别支持",
+                  "3. 加入即圈即搜支持",
+                  "设备树:",
+                  "1. 同步了一些上游更改",
+                  "2. 启用\"饱和色\"颜色模式",
+                  "3. KernelSU切换至<a href=\"https://github.com/rsuntk/KernelSU\" target=\"_blank\">RKSU分支</a>"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. Updated the Android security patch",
+                  "2. Added face unlock support",
+                  "3. Added Circle to Search support",
+                  "Device tree:",
+                  "1. Synced some upstream changes",
+                  "2. Enabled the \"Saturated\" color mode",
+                  "3. Switched KernelSU to the <a href=\"https://github.com/rsuntk/KernelSU\" target=\"_blank\">RKSU branch</a>"
+                ]
+              }
             },
             {
               "date": "2025-12-22",
-              "changes": [
-                "源码: ",
-                "1. 更新AviumUI源码",
-                "2. 更新SukiSU至<a href=\"https://github.com/SukiSU-Ultra/SukiSU-Ultra/tree/08e17bda0e4b975130b859aac626c660890e9a06\" target=\"_blank\">08e17bda@builtin</a>",
-                "修复: ",
-                "1. 修复潜在<code>__cgroup_bpf_run_filter_skb</code>中UAF导致的随机重启[<a href=\"https://github.com/LineageOS/android_kernel_qcom_sm8250/commit/a86148f89f96bc7aa8d758163bd9191bc10da6f9\" target=\"_blank\">a86148f</a>]",
-                "2. Updater: 更新日志url字符替换错误"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "源码: ",
+                  "1. 更新AviumUI源码",
+                  "2. 更新SukiSU至<a href=\"https://github.com/SukiSU-Ultra/SukiSU-Ultra/tree/08e17bda0e4b975130b859aac626c660890e9a06\" target=\"_blank\">08e17bda@builtin</a>",
+                  "3. 内核合并<a href=\"https://github.com/LineageOS/android_kernel_qcom_sm8250/tree/lineage-20\" target=\"_blank\">LineageOS/android_qcom_kernel_sm8250</a>",
+                  "修复: ",
+                  "1. 修复潜在<code>__cgroup_bpf_run_filter_skb</code>中UAF导致的随机重启[<a href=\"https://github.com/LineageOS/android_kernel_qcom_sm8250/commit/a86148f89f96bc7aa8d758163bd9191bc10da6f9\" target=\"_blank\">a86148f</a>]",
+                  "2. Updater: 更新日志url字符替换错误"
+                ],
+                "en-us": [
+                  "Sources: ",
+                  "1. Updated AviumUI sources",
+                  "2. Updated SukiSU to <a href=\"https://github.com/SukiSU-Ultra/SukiSU-Ultra/tree/08e17bda0e4b975130b859aac626c660890e9a06\" target=\"_blank\">08e17bda@builtin</a>",
+                  "3. Merged <a href=\"https://github.com/LineageOS/android_kernel_qcom_sm8250/tree/lineage-20\" target=\"_blank\">LineageOS/android_qcom_kernel_sm8250</a> into the kernel",
+                  "Fixes: ",
+                  "1. Fixed random reboots caused by a potential UAF in <code>__cgroup_bpf_run_filter_skb</code> [<a href=\"https://github.com/LineageOS/android_kernel_qcom_sm8250/commit/a86148f89f96bc7aa8d758163bd9191bc10da6f9\" target=\"_blank\">a86148f</a>]",
+                  "2. Updater: fixed wrong character replacement in the changelog URL"
+                ]
+              }
             },
             {
               "date": "2025-12-07",
-              "changes": [
-                "从SunOS摘来谷歌相册无限存储Spoof",
-                "更新上游源码，更新SukiSU",
-                "额外构建无root的boot镜像，网盘自取",
-                "同步上游设备树，加回Fast Output音频标签(解决音游延迟爆炸问题)",
-                "<s>加入了一些可能玄学的内核修改abab</s>"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "从SunOS摘来谷歌相册无限存储Spoof",
+                  "更新上游源码，更新SukiSU",
+                  "额外构建无root的boot镜像，网盘自取",
+                  "同步上游设备树，加回Fast Output音频标签(解决音游延迟爆炸问题)",
+                  "<s>加入了一些可能玄学的内核修改abab</s>"
+                ],
+                "en-us": [
+                  "Ported the Google Photos unlimited storage spoof from SunOS",
+                  "Updated upstream sources and SukiSU",
+                  "Also built a non-root boot image; grab it from the cloud drive",
+                  "Synced the upstream device tree and restored the Fast Output audio tag (fixes huge latency in rhythm games)",
+                  "<s>Added some possibly placebo kernel tweaks abab</s>"
+                ]
+              }
             },
             {
               "date": "2025-11-30",
-              "changes": [
-                "小米平板5 AviumUI 初始构建版本",
-                "切换SukiSU钩子为Manual Hook",
-                "初始版本源码修改: 去除los prop"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "小米平板5 AviumUI 初始构建版本",
+                  "切换SukiSU钩子为Manual Hook",
+                  "初始版本源码修改: 去除los prop"
+                ],
+                "en-us": [
+                  "Initial AviumUI build for Xiaomi Pad 5",
+                  "Switched the SukiSU hook to Manual Hook",
+                  "Initial source changes: removed the los prop"
+                ]
+              }
             }
           ]
         }

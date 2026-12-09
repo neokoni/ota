@@ -7,65 +7,116 @@
       "versions": [
         {
           "version": "uwu-17",
-          "label": "类原生 uwuAOSP 17",
+          "label": {
+            "zh-cn": "类原生 uwuAOSP 17",
+            "en-us": "Custom ROM uwuAOSP 17"
+          },
           "otaUrl": "/uwuAOSP/uwu-17/lemonades/ota.json",
           "releases": [
             {
               "date": "2026-10-31",
-              "changes": [
-                "上游代码:",
-                "初始构建: 更新至uwuAOSP 17.0.181",
-                "设备树:",
-                "1. 重构vibrator hal, 理论上改进了震动体验",
-                "2. KernelSU驱动改为BakaSU(rooted_boot)",
-                "3. 初始适配Android 17的LHDC支持",
-                "4. 从OxygenOS 14.0.0.2401(EX01)更新了部分blobs",
-                "5. 加入LineageOS的OPlus Legacy Face人脸解锁支持",
-                "6. 调整了状态栏显示区域的参数",
-                "7. 合并上游内核更改"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "初始构建: 更新至uwuAOSP 17.0.181",
+                  "设备树:",
+                  "1. 重构vibrator hal, 理论上改进了震动体验",
+                  "2. KernelSU驱动改为BakaSU(rooted_boot)",
+                  "3. 初始适配Android 17的LHDC支持",
+                  "4. 从OxygenOS 14.0.0.2401(EX01)更新了部分blobs",
+                  "5. 加入LineageOS的OPlus Legacy Face人脸解锁支持",
+                  "6. 调整了状态栏显示区域的参数",
+                  "7. 合并上游内核更改"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "Initial build: updated to uwuAOSP 17.0.181",
+                  "Device tree:",
+                  "1. Reworked the vibrator HAL, which should improve haptics",
+                  "2. Switched the KernelSU driver to BakaSU (rooted_boot)",
+                  "3. Initial adaptation of Android 17 LHDC support",
+                  "4. Updated some blobs from OxygenOS 14.0.0.2401 (EX01)",
+                  "5. Added LineageOS OPlus Legacy Face unlock support",
+                  "6. Adjusted the status bar display area parameters",
+                  "7. Merged upstream kernel changes"
+                ]
+              }
             }
           ]
         },
         {
           "version": "uwu-16",
-          "label": "类原生 uwuAOSP 16",
+          "label": {
+            "zh-cn": "类原生 uwuAOSP 16",
+            "en-us": "Custom ROM uwuAOSP 16"
+          },
           "otaUrl": "/uwuAOSP/uwu-16/lemonades/ota.json",
           "releases": [
             {
               "date": "2026-08-21",
-              "changes": [
-                "上游代码:",
-                "更新uwuAOSP源码",
-                "设备树:",
-                "1. 加入手电筒亮度调节(来自<a target=\"_blank\" href=\"https://github.com/spidey-t/device_oneplus_sm8250-common\">spidey-t's sm8250-common</a>)",
-                "2. 合并上游内核更改"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "更新uwuAOSP源码",
+                  "设备树:",
+                  "1. 加入手电筒亮度调节(来自<a target=\"_blank\" href=\"https://github.com/spidey-t/device_oneplus_sm8250-common\">spidey-t's sm8250-common</a>)",
+                  "2. 合并上游内核更改"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "Updated uwuAOSP sources",
+                  "Device tree:",
+                  "1. Added flashlight brightness control (from <a target=\"_blank\" href=\"https://github.com/spidey-t/device_oneplus_sm8250-common\">spidey-t's sm8250-common</a>)",
+                  "2. Merged upstream kernel changes"
+                ]
+              }
             },
             {
               "date": "2026-07-29",
-              "changes": [
-                "上游代码:",
-                "更新uwuAOSP源码",
-                "设备树:",
-                "1. 尝试优化功耗和发热",
-                "2. 合并上游内核更改"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "更新uwuAOSP源码",
+                  "设备树:",
+                  "1. 尝试优化功耗和发热",
+                  "2. 合并上游内核更改"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "Updated uwuAOSP sources",
+                  "Device tree:",
+                  "1. Tried to improve power consumption and heat",
+                  "2. Merged upstream kernel changes"
+                ]
+              }
             },
             {
               "date": "2026-07-09",
-              "changes": [
-                "上游代码:",
-                "更新uwuAOSP源码",
-                "设备树:",
-                "加入了一些来自<a target=\"_blank\" href=\"https://github.com/crdroidandroid/android_device_oneplus_sm8250-common\">crdroid</a>的sm8250-common提交, 感谢8T的crd维护者"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "更新uwuAOSP源码",
+                  "设备树:",
+                  "加入了一些来自<a target=\"_blank\" href=\"https://github.com/crdroidandroid/android_device_oneplus_sm8250-common\">crdroid</a>的sm8250-common提交, 感谢8T的crd维护者"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "Updated uwuAOSP sources",
+                  "Device tree:",
+                  "Added some sm8250-common commits from <a target=\"_blank\" href=\"https://github.com/crdroidandroid/android_device_oneplus_sm8250-common\">crdroid</a>; thanks to the 8T crd maintainers"
+                ]
+              }
             },
             {
               "date": "2026-06-20",
-              "changes": [
-                "**初始构建**"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "**初始构建**"
+                ],
+                "en-us": [
+                  "**Initial build**"
+                ]
+              }
             }
           ]
         }
@@ -76,109 +127,205 @@
       "versions": [
         {
           "version": "avium-16",
-          "label": "类原生 AviumUI 16",
+          "label": {
+            "zh-cn": "类原生 AviumUI 16",
+            "en-us": "Custom ROM AviumUI 16"
+          },
           "otaUrl": "/AviumUI/avium-16/lemonades/ota.json",
           "releases": [
             {
               "date": "2026-06-18",
-              "changes": [
-                "上游代码:",
-                "1. 更新AviumUI",
-                "2. 更新KernelSU",
-                "设备树:",
-                "优化自动亮度配置, 感谢<a href=\"https://github.com/neokoni/android_device_oneplus_lemonades/pull/1\" target=\"_blank\">@KMnO4y_Fish0</a>"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. 更新AviumUI",
+                  "2. 更新KernelSU",
+                  "设备树:",
+                  "优化自动亮度配置, 感谢<a href=\"https://github.com/neokoni/android_device_oneplus_lemonades/pull/1\" target=\"_blank\">@KMnO4y_Fish0</a>"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. Updated AviumUI",
+                  "2. Updated KernelSU",
+                  "Device tree:",
+                  "Improved the auto-brightness configuration; thanks to <a href=\"https://github.com/neokoni/android_device_oneplus_lemonades/pull/1\" target=\"_blank\">@KMnO4y_Fish0</a>"
+                ]
+              }
             },
             {
               "date": "2026-05-17",
-              "changes": [
-                "上游代码:",
-                "1. 更新AviumUI 16.2.1 Release",
-                "2. 更新KernelSU"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. 更新AviumUI 16.2.1 Release",
+                  "2. 更新KernelSU"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. Updated to AviumUI 16.2.1 Release",
+                  "2. Updated KernelSU"
+                ]
+              }
             },
             {
               "date": "2026-04-27",
-              "changes": [
-                "上游代码:",
-                "更新AviumUI 16.2.1 Preview"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. 更新AviumUI 16.2.1 Preview"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. Updated to AviumUI 16.2.1 Preview"
+                ]
+              }
             },
             {
               "date": "2026-04-22",
-              "changes": [
-                "上游代码:",
-                "1. AviumUI上游更新",
-                "设备树:",
-                "1. 减小自动降低刷新率的等待时间",
-                "2. 加入设置震动强度支持",
-                "3. 一些小改动",
-                "内核:",
-                "1. 更新KernelSU",
-                "2. 合并上游",
-                "3. zram压缩算法改为lz4"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. AviumUI上游更新",
+                  "设备树:",
+                  "1. 减小自动降低刷新率的等待时间",
+                  "2. 加入设置震动强度支持",
+                  "3. 一些小改动",
+                  "内核:",
+                  "1. 更新KernelSU",
+                  "2. 合并上游",
+                  "3. zram压缩算法改为lz4"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. AviumUI upstream update",
+                  "Device tree:",
+                  "1. Reduced the delay before automatically lowering the refresh rate",
+                  "2. Added vibration strength settings",
+                  "3. Minor changes",
+                  "Kernel:",
+                  "1. Updated KernelSU",
+                  "2. Merged upstream",
+                  "3. Changed the zram compression algorithm to lz4"
+                ]
+              }
             },
             {
               "date": "2026-03-19",
-              "changes": [
-                "上游代码:",
-                "1. 更新AviumUI",
-                "内核:",
-                "1. 更新KernelSU",
-                "2. 更新上游"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. 更新AviumUI",
+                  "内核:",
+                  "1. 更新KernelSU",
+                  "2. 更新上游"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. Updated AviumUI",
+                  "Kernel:",
+                  "1. Updated KernelSU",
+                  "2. Updated upstream"
+                ]
+              }
             },
             {
               "date": "2026-02-26",
-              "changes": [
-                "上游代码:",
-                "1. 更新AviumUI 16.2版本(QPR2)",
-                "内核:",
-                "1. 更新KernelSU"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. 更新AviumUI 16.2版本(QPR2)",
+                  "2. 更新KernelSU",
+                  "内核:",
+                  "1. 更新KernelSU"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. Updated to AviumUI 16.2 (QPR2)",
+                  "2. Updated KernelSU",
+                  "Kernel:",
+                  "1. Updated KernelSU"
+                ]
+              }
             },
             {
               "date": "2026-01-16",
-              "changes": [
-                "上游代码:",
-                "1. 更新安卓补丁",
-                "2. 加入人脸识别支持",
-                "3. 加入即圈即搜支持",
-                "设备树:",
-                "1. KernelSU切换至<a href=\"https://github.com/rsuntk/KernelSU\" target=\"_blank\">RKSU分支</a>"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "上游代码:",
+                  "1. 更新安卓补丁",
+                  "2. 加入人脸识别支持",
+                  "3. 加入即圈即搜支持",
+                  "设备树:",
+                  "1. KernelSU切换至<a href=\"https://github.com/rsuntk/KernelSU\" target=\"_blank\">RKSU分支</a>"
+                ],
+                "en-us": [
+                  "Upstream code:",
+                  "1. Updated the Android security patch",
+                  "2. Added face unlock support",
+                  "3. Added Circle to Search support",
+                  "Device tree:",
+                  "1. Switched KernelSU to the <a href=\"https://github.com/rsuntk/KernelSU\" target=\"_blank\">RKSU branch</a>"
+                ]
+              }
             },
             {
               "date": "2025-12-22",
-              "changes": [
-                "源码: ",
-                "1. 更新AviumUI源码",
-                "2. 更新SukiSU至<a href=\"https://github.com/SukiSU-Ultra/SukiSU-Ultra/tree/08e17bda0e4b975130b859aac626c660890e9a06\" target=\"_blank\">08e17bda@builtin</a>",
-                "3. 内核合并<a href=\"https://github.com/LineageOS/android_kernel_qcom_sm8250/tree/lineage-20\" target=\"_blank\">LineageOS/android_qcom_kernel_sm8250</a>",
-                "修复: ",
-                "1. <code>__cgroup_bpf_run_filter_skb</code>中UAF导致的随机重启[<a href=\"https://github.com/LineageOS/android_kernel_qcom_sm8250/commit/a86148f89f96bc7aa8d758163bd9191bc10da6f9\" target=\"_blank\">a86148f</a>]",
-                "2. Updater: 更新日志url字符替换错误"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "源码: ",
+                  "1. 更新AviumUI源码",
+                  "2. 更新SukiSU至<a href=\"https://github.com/SukiSU-Ultra/SukiSU-Ultra/tree/08e17bda0e4b975130b859aac626c660890e9a06\" target=\"_blank\">08e17bda@builtin</a>",
+                  "3. 内核合并<a href=\"https://github.com/LineageOS/android_kernel_qcom_sm8250/tree/lineage-20\" target=\"_blank\">LineageOS/android_qcom_kernel_sm8250</a>",
+                  "修复: ",
+                  "1. <code>__cgroup_bpf_run_filter_skb</code>中UAF导致的随机重启[<a href=\"https://github.com/LineageOS/android_kernel_qcom_sm8250/commit/a86148f89f96bc7aa8d758163bd9191bc10da6f9\" target=\"_blank\">a86148f</a>]",
+                  "2. Updater: 更新日志url字符替换错误"
+                ],
+                "en-us": [
+                  "Sources: ",
+                  "1. Updated AviumUI sources",
+                  "2. Updated SukiSU to <a href=\"https://github.com/SukiSU-Ultra/SukiSU-Ultra/tree/08e17bda0e4b975130b859aac626c660890e9a06\" target=\"_blank\">08e17bda@builtin</a>",
+                  "3. Merged <a href=\"https://github.com/LineageOS/android_kernel_qcom_sm8250/tree/lineage-20\" target=\"_blank\">LineageOS/android_qcom_kernel_sm8250</a> into the kernel",
+                  "Fixes: ",
+                  "1. Random reboots caused by a UAF in <code>__cgroup_bpf_run_filter_skb</code> [<a href=\"https://github.com/LineageOS/android_kernel_qcom_sm8250/commit/a86148f89f96bc7aa8d758163bd9191bc10da6f9\" target=\"_blank\">a86148f</a>]",
+                  "2. Updater: fixed wrong character replacement in the changelog URL"
+                ]
+              }
             },
             {
               "date": "2025-12-07",
-              "changes": [
-                "从SunOS摘来谷歌相册无限存储Spoof",
-                "更新上游源码，更新SukiSU",
-                "额外构建无root的boot镜像，网盘自取",
-                "内核从xiaomi sm8250加入了last kmsg",
-                "<s>加入了一些可能玄学的内核修改abab</s>"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "从SunOS摘来谷歌相册无限存储Spoof",
+                  "更新上游源码，更新SukiSU",
+                  "额外构建无root的boot镜像，网盘自取",
+                  "内核从xiaomi sm8250加入了last kmsg",
+                  "<s>加入了一些可能玄学的内核修改abab</s>"
+                ],
+                "en-us": [
+                  "Ported the Google Photos unlimited storage spoof from SunOS",
+                  "Updated upstream sources and SukiSU",
+                  "Also built a non-root boot image; grab it from the cloud drive",
+                  "Added last kmsg to the kernel from xiaomi sm8250",
+                  "<s>Added some possibly placebo kernel tweaks abab</s>"
+                ]
+              }
             },
             {
               "date": "2025-11-30",
-              "changes": [
-                "一加9R AviumUI 初始构建版本",
-                "切换SukiSU钩子为Manual Hook",
-                "<s>加入了可能有效玄学修改abab</s>",
-                "初始版本源码修改: 去除los prop"
-              ]
+              "changes": {
+                "zh-cn": [
+                  "一加9R AviumUI 初始构建版本",
+                  "切换SukiSU钩子为Manual Hook",
+                  "<s>加入了可能有效玄学修改abab</s>",
+                  "初始版本源码修改: 去除los prop"
+                ],
+                "en-us": [
+                  "Initial AviumUI build for OnePlus 9R",
+                  "Switched the SukiSU hook to Manual Hook",
+                  "<s>Added possibly effective placebo tweaks abab</s>",
+                  "Initial source changes: removed the los prop"
+                ]
+              }
             }
           ]
         }

@@ -1,9 +1,7 @@
 import { watch } from 'vue';
 import { createI18n, useI18n } from 'vue-i18n';
+import { DEFAULT_LOCALE } from './resolve';
 import type { AppTranslate, LocaleModule, LocaleOption, MessageKey, MessageSchema } from './types';
-
-/** 默认语言：浏览器语言未命中任何语言包时回退到该语言。 */
-export const DEFAULT_LOCALE = 'zh-cn';
 
 const STORAGE_KEY = 'locale';
 
@@ -117,3 +115,4 @@ export const useAppI18n = () => {
 };
 
 export type { AppTranslate, LocaleOption, MessageKey, MessageSchema };
+export { DEFAULT_LOCALE };

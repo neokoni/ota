@@ -38,6 +38,56 @@
 
 > **注意**：`releases` 数组的排序无关紧要，站点会在展示时按日期降序自动排列（最新日期显示在最前）。
 
+## 多语言（i18n）
+
+可翻译字段为 `name`（设备名）、`systems[].description`、`versions[].label` 与 `releases[].changes`，均支持两种写法：
+
+- **纯字符串**：所有语言共用同一份文本（兼容旧配置，无需翻译时使用）。
+- **语言映射**：`{ "<语言代码>": "文本" }`，语言代码与 `src/i18n/locales/` 下的文件名一致。
+
+```jsonc
+{
+  "name": "Xiaomi Pad 5",                       // 纯字符串：各语言共用
+  "systems": [
+    {
+      "name": "AviumUI",                          // 不可翻译：参与 URL
+      "versions": [
+        {
+          "version": "avium-16",                  // 不可翻译：参与 URL
+          "label": {
+            "zh-cn": "类原生 AviumUI 16",
+            "en-us": "Custom ROM AviumUI 16"
+          },
+          "releases": [
+            {
+              "date": "2026-06-18",
+              // changes 支持三种写法
+              "changes": {
+                "zh-cn": ["上游代码:", "1. 更新AviumUI"],
+                "en-us": ["Upstream code:", "1. Updated AviumUI"]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+`changes` 的三种写法：
+
+| 写法 | 示例 | 说明 |
+|------|------|------|
+| 字符串数组 | `["条目1", "条目2"]` | 所有语言共用 |
+| 条目级语言映射 | `["条目1", { "zh-cn": "条目2", "en-us": "Entry 2" }]` | 逐条翻译，可与纯字符串混用 |
+| 语言分组 | `{ "zh-cn": [...], "en-us": [...] }` | 整段翻译，保持各语言条目顺序一致 |
+
+解析规则：精确匹配当前语言 → 按主语言子标签匹配（如 `en-GB` 命中 `en-us`）→ 回退到默认语言 `zh-cn` → 取第一个可用值。因此只翻译部分语言时，缺失内容会自动回退到中文。
+
+> **注意**：`codename`、`systems[].name`、`versions[].version`、`otaUrl`、`date` 属于标识与链接字段，**不可翻译**，必须保持字符串。
+> 供刷机工具读取的纯文本更新日志（`/plain/...` 与 `Build/BP` 请求）固定使用默认语言 `zh-cn`。
+
 ## 添加新设备
 
 ### 第一步：创建设备 JSON 文件
