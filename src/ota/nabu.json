@@ -11,6 +11,16 @@
           "otaUrl": "/uwuAOSP/uwu-17/nabu/ota.json",
           "releases": [
             {
+              "date": "2026-12-09",
+              "changes": [
+                "上游代码:",
+                "1. 更新至uwuAOSP 17.0.184",
+                "设备树:",
+                "1. 修复qti c2的avc解码, 解决部分avc场景的解码问题e.g. FGO",
+                "2. 更新BakaSU版本(rooted_boot)"
+              ]
+            },
+            {
               "date": "2026-10-31",
               "changes": [
                 "上游代码:",
