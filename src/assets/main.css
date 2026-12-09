@@ -69,3 +69,9 @@ m3e-chip {
   --m3e-elevated-chip-elevation: 0;
   --m3e-elevated-chip-hover-elevation: 0;
 }
+
+/* 状态标签 / 状态图标块：中性容器色，仅用于区分“这是一个标签”，不用颜色表达状态语义。 */
+.status-surface {
+  color: var(--md-sys-color-on-surface-variant);
+  background-color: color-mix(in srgb, var(--md-sys-color-on-surface) 12%, transparent);
+}

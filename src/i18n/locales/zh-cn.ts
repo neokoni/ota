@@ -51,6 +51,24 @@ const messages = {
     latest: '最新',
     empty: '未找到更新日志',
   },
+  status: {
+    active: {
+      label: '维护中',
+      description: '该版本仍在持续维护，会定期跟进上游源码与设备树更新。',
+    },
+    need_test: {
+      label: '需要测试',
+      description: '暂时无法自行验证新的改动，需要您手动安装测试，确认无问题后才会公开发布。',
+    },
+    deprecated: {
+      label: '已停更',
+      description: '该 ROM 已停止维护，不会再收到新的构建，建议迁移到仍在维护的 ROM。',
+    },
+    upgradable: {
+      label: '可升级',
+      description: '该版本已有更新的版本可迁移。',
+    },
+  },
   notFound: {
     description: '哎呀呀, 找不到了喵。',
     home: '主页',

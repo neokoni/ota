@@ -1,6 +1,7 @@
 import { computed } from 'vue';
 import { i18n } from '@/i18n';
 import { resolveChanges, resolveText, type LocalizedChanges, type LocalizedText } from '@/i18n/resolve';
+import { isSystemStatus, isVersionStatus, type SystemStatus, type VersionStatus } from './status';
 
 /** `src/ota/*.json` 的原始结构：可翻译字段为 `LocalizedText` / `LocalizedChanges`。 */
 export interface ReleaseConfig {
@@ -13,12 +14,16 @@ export interface VersionConfig {
   version: string;
   label: LocalizedText;
   otaUrl?: string;
+  /** 必填：版本的维护状态。 */
+  status: VersionStatus;
   releases: ReleaseConfig[];
 }
 
 export interface SystemConfig {
   name: string;
   description?: LocalizedText;
+  /** 可选：填写后会在系统列表中显示状态小标签。 */
+  status?: SystemStatus;
   versions: VersionConfig[];
 }
 
@@ -39,12 +44,15 @@ export interface Version {
   version: string;
   label: string;
   otaUrl?: string;
+  /** JSON 中必填；缺失或非法时为 `undefined`，视图不展示状态。 */
+  status?: VersionStatus;
   releases: Release[];
 }
 
 export interface System {
   name: string;
   description?: string;
+  status?: SystemStatus;
   versions: Version[];
 }
 
@@ -65,9 +73,11 @@ const localizeDevice = (device: DeviceConfig, locale: string): Device => ({
   systems: device.systems.map((system) => ({
     ...system,
     description: system.description === undefined ? undefined : resolveText(system.description, locale),
+    status: isSystemStatus(system.status) ? system.status : undefined,
     versions: system.versions.map((version) => ({
       ...version,
       label: resolveText(version.label, locale),
+      status: isVersionStatus(version.status) ? version.status : undefined,
       releases: version.releases.map((release) => ({
         ...release,
         changes: resolveChanges(release.changes, locale),

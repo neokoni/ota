@@ -4,6 +4,7 @@
   "systems": [
     {
       "name": "uwuAOSP",
+      "status": "active",
       "versions": [
         {
           "version": "uwu-17",
@@ -12,6 +13,7 @@
             "en-us": "Custom ROM uwuAOSP 17"
           },
           "otaUrl": "/uwuAOSP/uwu-17/nabu/ota.json",
+          "status": "active",
           "releases": [
             {
               "date": "2026-12-09",
@@ -72,6 +74,7 @@
             "en-us": "Custom ROM uwuAOSP 16"
           },
           "otaUrl": "/uwuAOSP/uwu-16/nabu/ota.json",
+          "status": "upgradable",
           "releases": [
             {
               "date": "2026-08-19",
@@ -133,6 +136,7 @@
     },
     {
       "name": "AviumUI",
+      "status": "deprecated",
       "versions": [
         {
           "version": "avium-16",
@@ -141,6 +145,7 @@
             "en-us": "Custom ROM AviumUI 16"
           },
           "otaUrl": "/AviumUI/avium-16/nabu/ota.json",
+          "status": "deprecated",
           "releases": [
             {
               "date": "2026-06-18",

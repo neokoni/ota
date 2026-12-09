@@ -25,6 +25,18 @@
       </div>
     </m3e-card>
 
+    <m3e-card v-if="statusMeta" variant="filled" class="status-card">
+      <div slot="content" class="status-content">
+        <span class="status-icon status-surface">
+          <m3e-icon :name="statusMeta.icon"></m3e-icon>
+        </span>
+        <div class="status-text">
+          <m3e-heading variant="title" size="small">{{ t(statusMeta.label) }}</m3e-heading>
+          <p class="status-description">{{ t(statusMeta.description) }}</p>
+        </div>
+      </div>
+    </m3e-card>
+
     <div v-if="changelogData" class="changelog-list">
       <m3e-card
         v-for="(release, index) in changelogData.releases"
@@ -56,6 +68,7 @@
 import { computed } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { getDevice, getSystem } from '@/config/devices';
+import { STATUS_META } from '@/config/status';
 import { useAppI18n } from '@/i18n';
 
 const route = useRoute();
@@ -71,6 +84,9 @@ const deviceName = computed(() => device.value?.name || codename.value);
 const system = computed(() => getSystem(codename.value, systemName.value));
 const versionConfig = computed(() => system.value?.versions.find(v => v.version === versionName.value));
 const otaUrl = computed(() => versionConfig.value?.otaUrl);
+
+const status = computed(() => versionConfig.value?.status);
+const statusMeta = computed(() => (status.value ? STATUS_META[status.value] : undefined));
 
 const changelogData = computed(() => {
   if (!versionConfig.value) return null;
@@ -107,6 +123,37 @@ const changelogData = computed(() => {
 
 .hero-actions {
   margin-top: 16px;
+}
+
+.status-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  box-sizing: border-box;
+}
+
+.status-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  --m3e-icon-size: 22px;
+}
+
+.status-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.status-description {
+  margin: 0;
+  line-height: 1.6;
+  color: var(--md-sys-color-on-surface-variant);
 }
 
 .changelog-list {

@@ -22,7 +22,10 @@
         @click="selectSystem(system.name)"
       >
         <m3e-icon slot="leading" name="deployed_code"></m3e-icon>
-        {{ system.name }}
+        <span class="system-name">
+          {{ system.name }}
+          <StatusLabel v-if="system.status" :status="system.status" />
+        </span>
         <span slot="supporting-text">{{ t('device.versionCount', system.versions.length) }}</span>
         <m3e-icon slot="trailing" name="chevron_right"></m3e-icon>
       </m3e-list-action>
@@ -38,6 +41,7 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
+import StatusLabel from '@/components/StatusLabel.vue';
 import { getDevice } from '@/config/devices';
 import { useAppI18n } from '@/i18n';
 
@@ -100,6 +104,15 @@ function selectSystem(system: string) {
 
 .system-list {
   --m3e-segmented-list-item-container-color: var(--md-sys-color-surface-container-high);
+}
+
+/* 列表项内容区是纵向 flex：名称与状态标签需包在同一个元素内，否则标签会被拉伸成整行。 */
+.system-name {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 8px;
+  max-width: 100%;
 }
 
 .empty-state {

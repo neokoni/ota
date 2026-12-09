@@ -46,6 +46,24 @@ const messages: MessageSchema = {
     latest: 'Latest',
     empty: 'Changelog not found',
   },
+  status: {
+    active: {
+      label: 'Maintained',
+      description: 'This version is actively maintained and keeps up with upstream and device tree updates.',
+    },
+    need_test: {
+      label: 'Needs testing',
+      description: 'We cannot verify new changes ourselves for now. Please flash it manually to test; it will only be released publicly once it is confirmed to be stable.',
+    },
+    deprecated: {
+      label: 'Discontinued',
+      description: 'This ROM is no longer maintained and will not receive new builds; consider moving to a maintained ROM.',
+    },
+    upgradable: {
+      label: 'Upgradable',
+      description: 'A newer version is available to migrate to.',
+    },
+  },
   notFound: {
     description: 'Oops, this page could not be found.',
     home: 'Home',

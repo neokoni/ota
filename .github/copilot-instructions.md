@@ -78,10 +78,12 @@ src/ota/*.json
   "name": "Xiaomi Pad 5",
   "systems": [{
     "name": "AviumUI",
+    "status": "deprecated",             // 可选：系统级状态，填写后在系统列表显示小标签
     "versions": [{
       "version": "avium-16",           // 版本标识（用于路由和 URL）
       "label": "类原生 AviumUI 16",    // 显示名称
       "otaUrl": "/AviumUI/avium-16/nabu/ota.json",  // 可选，指向 public/ 下的 ota.json
+      "status": "deprecated",          // 必填：版本级状态，更新日志页顶部展示
       "releases": [{                   // 按日期降序自动排列（ChangelogView 中排序）
         "date": "2026-02-26",
         "changes": ["更新内容（支持 HTML 内联标签：<a> <code> <s>）"]
@@ -90,6 +92,8 @@ src/ota/*.json
   }]
 }
 ```
+
+状态取值：`active`（维护中）/ `need_test`（需要测试）/ `deprecated`（已停更）/ `upgradable`（可升级，仅版本级），图标与文案定义在 `src/config/status.ts` 与 `src/i18n/locales/*`。
 
 ## UI 设计惯例（CSS 规范）
 

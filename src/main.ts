@@ -34,9 +34,13 @@ import '@m3e/icons/outlined/menu';
 import '@m3e/icons/outlined/menu_open';
 import '@m3e/icons/outlined/open_in_new';
 import '@m3e/icons/outlined/rocket_launch';
+import '@m3e/icons/outlined/science';
 import '@m3e/icons/outlined/system_update_alt';
 import '@m3e/icons/outlined/translate';
 import '@m3e/icons/outlined/update';
+import '@m3e/icons/outlined/update_disabled';
+import '@m3e/icons/outlined/upgrade';
+import '@m3e/icons/outlined/verified';
 
 import { createApp } from 'vue';
 import App from './App.vue';
