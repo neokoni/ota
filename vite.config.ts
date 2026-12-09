@@ -6,10 +6,11 @@ import { defineConfig, type Connect, type Plugin } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import vueJsx from '@vitejs/plugin-vue-jsx'
 import vueDevTools from 'vite-plugin-vue-devtools'
+import { DEFAULT_LOCALE, resolveChanges, type LocalizedChanges } from './src/i18n/resolve'
 
 interface Release {
   date: string;
-  changes: string[];
+  changes: LocalizedChanges;
 }
 
 interface OtaDevice {
@@ -63,7 +64,10 @@ const buildBpPlainText = (codename: string, systemName: string, version: string)
 
   return releases
     .map((release) => {
-      const content = (release.changes || []).map((line) => stripHtml(line)).join('  \n');
+      // 纯文本更新日志供刷机工具读取，固定使用默认语言，避免工具侧内容随浏览器语言变化。
+      const content = resolveChanges(release.changes, DEFAULT_LOCALE)
+        .map((line) => stripHtml(line))
+        .join('  \n');
       return `${release.date}\n==================\n${content}`;
     })
     .join('\n\n');
@@ -216,4 +220,23 @@ export default defineConfig({
       '@': fileURLToPath(new URL('./src', import.meta.url))
     },
   },
+  build: {
+    rollupOptions: {
+      output: {
+        // 拆分体积较大的依赖，避免单一入口 chunk 超过 500 kB 的警告阈值
+        manualChunks(id) {
+          if (!id.includes('node_modules')) return;
+          if (id.includes('@m3e/icons')) return 'm3e-icons';
+          if (id.includes('@m3e/web')) {
+            return /@m3e\/web\/dist\/core/.test(id) ? 'm3e-core' : 'm3e-components';
+          }
+          if (/node_modules\/(lit|@lit|@floating-ui|composed-offset-position|tslib)\//.test(id)) {
+            return 'm3e-core';
+          }
+          if (/node_modules\/(vue|@vue|vue-router|vue-i18n|@intlify)\//.test(id)) return 'vue';
+          if (id.includes('@material/material-color-utilities')) return 'material-color';
+        },
+      },
+    },
+  }
 })
