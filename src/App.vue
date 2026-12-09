@@ -144,6 +144,15 @@ function syncDrawer(event: Event) {
   --m3e-app-bar-container-color: var(--md-sys-color-surface);
 }
 
+/* 语言菜单选中项：改用强调色（primary）容器色，替代组件默认的 tertiary 容器色。 */
+#language-menu {
+  --m3e-menu-item-selected-container-color: var(--md-sys-color-primary-container);
+  --m3e-menu-item-selected-color: var(--md-sys-color-on-primary-container);
+  --m3e-menu-item-selected-container-hover-color: var(--md-sys-color-on-primary-container);
+  --m3e-menu-item-selected-container-focus-color: var(--md-sys-color-on-primary-container);
+  --m3e-menu-item-selected-ripple-color: var(--md-sys-color-on-primary-container);
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
