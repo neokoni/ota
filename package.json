@@ -19,7 +19,7 @@
     "@m3e/icons": "^1.0.22",
     "@m3e/web": "^2.11.3",
     "@material/material-color-utilities": "^0.4.0",
-    "vue": "3.5.13",
+    "vue": "3.5.47",
     "vue-i18n": "^11.4.27",
     "vue-router": "^4.6.3"
   },
